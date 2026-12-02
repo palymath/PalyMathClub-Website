@@ -8,10 +8,9 @@ export const metadata: Metadata = {
 }
 
 const meetings = [
-  { month: 'NOV', day: '18', weekday: 'Wednesday', time: 'After school', type: 'Practice', title: 'No Meeting' },
-  { month: 'NOV', day: '19', weekday: 'Thursday', time: 'Lunch time', type: 'Lecture', title: 'Shortest Paths Lecture / Signing Cards for BMT Chaperones' },
-  { month: 'NOV', day: '25', weekday: 'Wednesday', time: 'After school', type: 'Practice', title: 'No Meeting (Thanksgiving Break)' },
-  { month: 'NOV', day: '26', weekday: 'Thursday', time: 'Lunch time', type: 'Lecture', title: 'No Meeting (Thanksgiving Break)' }
+  { month: 'DEC', day: '2', weekday: 'Wednesday', time: 'After school', type: 'Practice', title: 'No Meeting' },
+  { month: 'DEC', day: '3', weekday: 'Thursday', time: 'Lunch time', type: 'Competition', title: 'Math Jeopardy' },
+  { month: 'DEC', day: '4-31', weekday: 'N/A', time: 'N/A', type: 'Lecture', title: 'No Meetings (Dead Week, Finals, Winter Break)' }
 ]
 
 export default function MeetingsPage() {
