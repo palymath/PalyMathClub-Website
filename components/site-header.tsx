@@ -2,6 +2,7 @@ import { Camera, Mail, MessageCircle, PlayCircle } from 'lucide-react'
 
 const links = [
   { label: 'home', href: '/' },
+  { label: 'sponsors', href: '/sponsors' },
   { label: 'events', href: '/events' },
   { label: 'upcoming meetings', href: '/meetings' },
   { label: 'leadership', href: '/board' },
