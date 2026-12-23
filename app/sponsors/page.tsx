@@ -74,7 +74,7 @@ export default function SponsorsPage() {
               href="https://paypal.com/paypalme/palymathclub"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-[#1b5e3c] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#154a2f]"
+              className="inline-flex items-center gap-2 rounded-full border border-[#1b5e3c] bg-white px-5 py-3 text-sm font-bold text-[#1b5e3c] transition-colors hover:bg-[#dcebd7]"
             >
               Donate via PayPal
               <ArrowUpRight className="size-4" aria-hidden="true" />
